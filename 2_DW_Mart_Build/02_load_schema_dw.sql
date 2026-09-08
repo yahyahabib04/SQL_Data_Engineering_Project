@@ -32,7 +32,6 @@ INSERT INTO skills_job_dim(skill_id, job_id)
 SELECT skill_id, job_id
 FROM read_csv('https://storage.googleapis.com/sql_de/skills_job_dim.csv',
     AUTO_DETECT = true);
-<<<<<<< HEAD
 
 
 SELECT 'Company Dim' AS table_name, COUNT(*) AS record_count FROM company_dim
@@ -56,5 +55,3 @@ SELECT * FROM job_postings_fact LIMIT 5;
 SELECT '=== Skills Job Bridge  Sample ===' AS info;
 SELECT * FROM skills_job_dim LIMIT 5;
 
-=======
->>>>>>> 6872710 (create and load data warehouse schema)
